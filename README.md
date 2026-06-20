@@ -57,6 +57,12 @@ is still required (to run `npm install` and the precompile step), but in
 
 ## Install
 
+> [!NOTE]  
+> The installer supports homebrew installation. You can install it with the following command:  
+> `brew install shapelayer/ytdp-host/ytdp-host`  
+>  
+> For detailed information of the formula, visit [here](https://github.com/ShapeLayer/homebrew-ytdp-host).
+
 ```sh
 ./scripts/install.sh
 ```
