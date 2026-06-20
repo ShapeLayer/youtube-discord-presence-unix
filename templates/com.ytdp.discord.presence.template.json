@@ -1,0 +1,9 @@
+{
+    "name": "com.ytdp.discord.presence",
+    "description": "Component of the YouTubeDiscordPresence extension that allows the usage of native messaging.",
+    "path": "__YTDP_HOST_PATH__",
+    "type": "stdio",
+    "allowed_origins": [
+        "chrome-extension://hnmeidgkfcbpjjjpmjmpehjdljlaeaaa/"
+    ]
+}

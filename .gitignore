@@ -1,0 +1,8 @@
+# Vendored upstream source (fetched by build.sh)
+/vendor/
+
+# Build artifacts (generated wrapper, etc.)
+/build/
+
+# macOS noise
+.DS_Store
